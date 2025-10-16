@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="projet.commun.exception.ExceptionValidation"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="projet.ejb.data.Utilisateur"/>
+    <fullyQualifiedTypeName name="projet.ejb.data.Parcelle"/>
+    <fullyQualifiedTypeName name="projet.jsf.data.Parcelle"/>
+    <fullyQualifiedTypeName name="projet.ejb.data.Reservation"/>
+    <fullyQualifiedTypeName name="projet.jsf.data.Reservation"/>
+    <fullyQualifiedTypeName name="projet.commun.dto.DtoReservation"/>
+    <fullyQualifiedTypeName name="javax.inject.Inject"/>
+    <fullyQualifiedTypeName name="projet.commun.service.IServiceUtilisateur"/>
+    <fullyQualifiedTypeName name="projet.commun.service.IServiceParcelle"/>
+    <fullyQualifiedTypeName name="java.sql.Date"/>
+    <fullyQualifiedTypeName name="projet.commun.dto.DtoUtilisateur"/>
+    <fullyQualifiedTypeName name="projet.commun.dto.DtoParcelle"/>
+    <fullyQualifiedTypeName name="projet.ejb.dao.jpa.DaoUtilisateur"/>
+    <fullyQualifiedTypeName name="projet.ejb.dao.jpa.DaoParcelle"/>
+    <fullyQualifiedTypeName name="projet.ejb.dao.IDaoUtilisateur"/>
+    <fullyQualifiedTypeName name="projet.ejb.dao.IDaoParcelle"/>
+</qualifiedTypeNameHistroy>

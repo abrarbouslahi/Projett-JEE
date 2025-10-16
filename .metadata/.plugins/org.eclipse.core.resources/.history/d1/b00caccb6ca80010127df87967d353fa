@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui:composition template="/template/page-standard.xhtml"
+    xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:h="http://java.sun.com/jsf/html"
+    xmlns:ui="http://java.sun.com/jsf/facelets">
+
+    <ui:define name="titre">Nouveau compte</ui:define>
+
+    <ui:define name="contenu">
+        <h:messages globalOnly="true" style="color:red;" />
+
+        <h:form>
+            <h:panelGrid columns="2" cellpadding="5">
+                <h:outputLabel for="pseudo" value="Pseudo :" />
+                <h:inputText id="pseudo" value="#{modelUtilisateur.dto.pseudo}" required="true" />
+
+                <h:outputLabel for="email" value="Email :" />
+                <h:inputText id="email" value="#{modelUtilisateur.dto.email}" required="true" />
+
+                <h:outputLabel for="mdp" value="Mot de passe :" />
+                <h:inputSecret id="mdp" value="#{modelUtilisateur.dto.motDePasse}" required="true" />
+            </h:panelGrid>
+
+            <br/>
+            <h:commandButton value="Créer le compte" action="#{modelUtilisateur.ajouterUtilisateur}" />
+        </h:form>
+    </ui:define>
+</ui:composition>

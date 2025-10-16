@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kb-project>
+ <depends-on-projects>
+  <project name="projet-ejb"/>
+  <project name="projet-commun"/>
+ </depends-on-projects>
+ <used-by-projects/>
+ <paths>
+  <path value="C:/DEV26/AppData/maven/org/jboss/shrinkwrap/descriptors/shrinkwrap-descriptors-api-base/2.0.0/shrinkwrap-descriptors-api-base-2.0.0.jar"/>
+  <path value="C:/DEV26/AppData/maven/jakarta/persistence/jakarta.persistence-api/2.2.3/jakarta.persistence-api-2.2.3.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/mapstruct/mapstruct-processor/1.5.5.Final/mapstruct-processor-1.5.5.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/logging/jboss-logging/3.4.3.Final/jboss-logging-3.4.3.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/com/fasterxml/classmate/1.5.1/classmate-1.5.1.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/shrinkwrap/shrinkwrap-impl-base/1.2.6/shrinkwrap-impl-base-1.2.6.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/container/arquillian-container-impl-base/1.6.0.Final/arquillian-container-impl-base-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/test/arquillian-test-impl-base/1.6.0.Final/arquillian-test-impl-base-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/shrinkwrap/descriptors/shrinkwrap-descriptors-spi/2.0.0/shrinkwrap-descriptors-spi-2.0.0.jar"/>
+  <path value="C:/DEV26/AppData/maven/jakarta/inject/jakarta.inject-api/1.0.5/jakarta.inject-api-1.0.5.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/spec/javax/ws/rs/jboss-jaxrs-api_2.1_spec/2.0.2.Final/jboss-jaxrs-api_2.1_spec-2.0.2.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/spec/javax/ejb/jboss-ejb-api_3.2_spec/2.0.0.Final/jboss-ejb-api_3.2_spec-2.0.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/core/arquillian-core-impl-base/1.6.0.Final/arquillian-core-impl-base-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/spec/javax/annotation/jboss-annotations-api_1.3_spec/2.0.1.Final/jboss-annotations-api_1.3_spec-2.0.1.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/test/arquillian-test-api/1.6.0.Final/arquillian-test-api-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/test/arquillian-test-spi/1.6.0.Final/arquillian-test-spi-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/spec/javax/servlet/jboss-servlet-api_4.0_spec/2.0.0.Final/jboss-servlet-api_4.0_spec-2.0.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/junit/junit/4.13.1/junit-4.13.1.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/spec/javax/faces/jboss-jsf-api_2.3_spec/3.1.0.SP01/jboss-jsf-api_2.3_spec-3.1.0.SP01.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/container/arquillian-container-spi/1.6.0.Final/arquillian-container-spi-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/javax/validation/validation-api/2.0.1.Final/validation-api-2.0.1.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/core/arquillian-core-api/1.6.0.Final/arquillian-core-api-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/core/arquillian-core-spi/1.6.0.Final/arquillian-core-spi-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/config/arquillian-config-spi/1.6.0.Final/arquillian-config-spi-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/config/arquillian-config-impl-base/1.6.0.Final/arquillian-config-impl-base-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/protocol/arquillian-protocol-servlet/1.6.0.Final/arquillian-protocol-servlet-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/shrinkwrap/shrinkwrap-spi/1.2.6/shrinkwrap-spi-1.2.6.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/container/arquillian-container-test-impl-base/1.6.0.Final/arquillian-container-test-impl-base-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/hibernate/validator/hibernate-validator/6.0.23.Final/hibernate-validator-6.0.23.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/shrinkwrap/shrinkwrap-api/1.2.6/shrinkwrap-api-1.2.6.jar"/>
+  <path value="/projet-web/src/main/webapp/WEB-INF/faces-config.xml">
+   <libraries>
+    <library class="faces-config">
+     <id class="model-object"
+      path="FileSystems/WEB-INF/faces-config.xml" project="projet-web"/>
+    </library>
+   </libraries>
+  </path>
+  <path value="C:/DEV26/AppData/maven/org/jboss/spec/javax/transaction/jboss-transaction-api_1.3_spec/2.0.0.Final/jboss-transaction-api_1.3_spec-2.0.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/junit/arquillian-junit-core/1.6.0.Final/arquillian-junit-core-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/container/arquillian-container-test-api/1.6.0.Final/arquillian-container-test-api-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/jakarta/enterprise/jakarta.enterprise.cdi-api/2.0.2/jakarta.enterprise.cdi-api-2.0.2.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/junit/arquillian-junit-container/1.6.0.Final/arquillian-junit-container-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/container/arquillian-container-test-spi/1.6.0.Final/arquillian-container-test-spi-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/jboss/arquillian/config/arquillian-config-api/1.6.0.Final/arquillian-config-api-1.6.0.Final.jar"/>
+  <path value="C:/DEV26/AppData/maven/org/mapstruct/mapstruct/1.5.5.Final/mapstruct-1.5.5.Final.jar"/>
+ </paths>
+ <validation>
+  <core validator-id="jsf-verification"/>
+  <core validator-id="jboss.cdi.core">
+   <linked-resource declaration="true" name="%1;" path="%0"/>
+   <linked-resource name="%3;%4;%5;" path="%2"/>
+   <linked-resource name="%7;%4;" path="%6"/>
+   <linked-resource name="%9;" path="%8"/>
+   <linked-resource name="%11;" path="%10"/>
+   <linked-resource name="%4;" path="%12"/>
+   <linked-resource name="%7;%3;%4;%5;" path="%13"/>
+   <linked-resource declaration="true" name="%14;" path="%11"/>
+   <linked-resource name="%9;" path="%15"/>
+   <linked-resource name="%4;" path="%16"/>
+   <linked-resource declaration="true" name="%17;" path="%9"/>
+   <linked-resource name="%7;%3;%4;%5;" path="%18"/>
+   <linked-resource declaration="true" name="%20;" path="%19"/>
+   <linked-resource name="%22;" path="%21"/>
+   <linked-resource name="%3;%4;%5;" path="%23"/>
+   <linked-resource declaration="true" name="%25;" path="%24"/>
+   <linked-resource declaration="true" name="%27;" path="%26"/>
+   <linked-resource name="%22;%19;" path="%28"/>
+   <linked-resource name="%22;%19;" path="%29"/>
+   <linked-resource name="%7;%4;" path="%30"/>
+   <linked-resource declaration="true" name="%31;" path="%22"/>
+   <linked-resource name="%22;" path="%32"/>
+   <linked-resource declaration="true" name="%33;" path="%32"/>
+   <linked-resource name="%11;" path="%34"/>
+   <linked-resource declaration="true" name="%36;" path="%35"/>
+   <linked-resource name="%22;" path="%37"/>
+   <linked-resource declaration="true" name="%38;" path="%37"/>
+   <linked-resource declaration="true" name="%40;" path="%39"/>
+  </core>
+  <core validator-id="jboss.jsf.core"/>
+  <el>
+   <linked-el length="20" name="%41" offset="2239" path="%42"/>
+   <linked-el length="22" name="%43" offset="1348" path="%44"/>
+   <linked-el length="16" name="%45" offset="2175" path="%42"/>
+   <linked-el length="40" name="%46" offset="2979" path="%42"/>
+   <linked-el length="30" name="%47" offset="2925" path="%42"/>
+   <linked-el length="40" name="%48" offset="1241" path="%49"/>
+   <linked-el length="21" name="%50" offset="4454" path="%51"/>
+   <linked-el length="18" name="%52" offset="3072" path="%53"/>
+   <linked-el length="18" name="%52" offset="1433" path="%51"/>
+   <linked-el length="21" name="%52" offset="4137" path="%51"/>
+   <linked-el length="21" name="%52" offset="5356" path="%53"/>
+   <linked-el length="16" name="%54" offset="2175" path="%42"/>
+   <linked-el length="20" name="%54" offset="2239" path="%42"/>
+   <linked-el length="29" name="%54" offset="2846" path="%42"/>
+   <linked-el length="26" name="%54" offset="2778" path="%42"/>
+   <linked-el length="81" name="%9" offset="2872" path="%55"/>
+   <linked-el length="41" name="%9" offset="631" path="%56"/>
+   <linked-el length="41" name="%9" offset="814" path="%56"/>
+   <linked-el length="41" name="%9" offset="2509" path="%56"/>
+   <linked-el length="67" name="%9" offset="3621" path="%57"/>
+   <linked-el length="60" name="%9" offset="2146" path="%56"/>
+   <linked-el length="44" name="%9" offset="559" path="%56"/>
+   <linked-el length="28" name="%9" offset="2939" path="%57"/>
+   <linked-el length="40" name="%9" offset="1811" path="%56"/>
+   <linked-el length="30" name="%58" offset="1188" path="%42"/>
+   <linked-el length="25" name="%58" offset="889" path="%42"/>
+   <linked-el length="16" name="%58" offset="618" path="%42"/>
+   <linked-el length="23" name="%58" offset="1482" path="%42"/>
+   <linked-el length="26" name="%59" offset="2778" path="%42"/>
+   <linked-el length="37" name="%21" offset="842" path="%60"/>
+   <linked-el length="33" name="%21" offset="1070" path="%49"/>
+   <linked-el length="61" name="%21" offset="914" path="%61"/>
+   <linked-el length="41" name="%21" offset="1219" path="%60"/>
+   <linked-el length="15" name="%21" offset="889" path="%49"/>
+   <linked-el length="81" name="%21" offset="2872" path="%55"/>
+   <linked-el length="42" name="%21" offset="1815" path="%62"/>
+   <linked-el length="36" name="%21" offset="1585" path="%60"/>
+   <linked-el length="46" name="%21" offset="1941" path="%62"/>
+   <linked-el length="33" name="%21" offset="336" path="%60"/>
+   <linked-el length="25" name="%21" offset="655" path="%49"/>
+   <linked-el length="34" name="%21" offset="1942" path="%60"/>
+   <linked-el length="17" name="%21" offset="821" path="%49"/>
+   <linked-el length="61" name="%21" offset="911" path="%63"/>
+   <linked-el length="62" name="%14" offset="903" path="%64"/>
+   <linked-el length="61" name="%14" offset="1560" path="%64"/>
+   <linked-el length="81" name="%14" offset="2872" path="%55"/>
+   <linked-el length="42" name="%14" offset="2584" path="%65"/>
+   <linked-el length="25" name="%14" offset="2586" path="%55"/>
+   <linked-el length="21" name="%14" offset="2778" path="%55"/>
+   <linked-el length="57" name="%14" offset="1180" path="%64"/>
+   <linked-el length="60" name="%14" offset="1854" path="%64"/>
+   <linked-el length="38" name="%14" offset="3045" path="%65"/>
+   <linked-el length="37" name="%14" offset="2852" path="%65"/>
+   <linked-el length="25" name="%14" offset="582" path="%64"/>
+   <linked-el length="34" name="%14" offset="2694" path="%55"/>
+   <linked-el length="25" name="%66" offset="1209" path="%44"/>
+   <linked-el length="27" name="%66" offset="1292" path="%44"/>
+   <linked-el length="30" name="%66" offset="1519" path="%44"/>
+   <linked-el length="22" name="%66" offset="1348" path="%44"/>
+   <linked-el length="30" name="%66" offset="1157" path="%44"/>
+   <linked-el length="18" name="%67" offset="3072" path="%53"/>
+   <linked-el length="18" name="%67" offset="1433" path="%51"/>
+   <linked-el length="25" name="%68" offset="1209" path="%44"/>
+   <linked-el length="27" name="%68" offset="1292" path="%44"/>
+   <linked-el length="30" name="%68" offset="1157" path="%44"/>
+   <linked-el length="21" name="%69" offset="5531" path="%53"/>
+   <linked-el length="30" name="%70" offset="1188" path="%42"/>
+   <linked-el length="25" name="%70" offset="889" path="%42"/>
+   <linked-el length="23" name="%70" offset="1482" path="%42"/>
+   <linked-el length="60" name="%71" offset="1016" path="%44"/>
+   <linked-el length="33" name="%71" offset="1983" path="%44"/>
+   <linked-el length="30" name="%22" offset="2092" path="%62"/>
+   <linked-el length="42" name="%22" offset="1815" path="%62"/>
+   <linked-el length="46" name="%22" offset="1941" path="%62"/>
+   <linked-el length="19" name="%26" offset="1905" path="%44"/>
+   <linked-el length="19" name="%72" offset="3201" path="%57"/>
+   <linked-el length="41" name="%72" offset="631" path="%56"/>
+   <linked-el length="41" name="%72" offset="814" path="%56"/>
+   <linked-el length="19" name="%72" offset="3269" path="%57"/>
+   <linked-el length="60" name="%72" offset="2146" path="%56"/>
+   <linked-el length="22" name="%72" offset="3129" path="%57"/>
+   <linked-el length="44" name="%72" offset="559" path="%56"/>
+   <linked-el length="25" name="%72" offset="3050" path="%57"/>
+   <linked-el length="18" name="%72" offset="3339" path="%57"/>
+   <linked-el length="40" name="%72" offset="1811" path="%56"/>
+   <linked-el length="37" name="%20" offset="842" path="%60"/>
+   <linked-el length="41" name="%20" offset="2346" path="%60"/>
+   <linked-el length="33" name="%20" offset="1070" path="%49"/>
+   <linked-el length="28" name="%20" offset="451" path="%49"/>
+   <linked-el length="41" name="%20" offset="1219" path="%60"/>
+   <linked-el length="15" name="%20" offset="889" path="%49"/>
+   <linked-el length="40" name="%20" offset="1241" path="%49"/>
+   <linked-el length="42" name="%20" offset="402" path="%60"/>
+   <linked-el length="36" name="%20" offset="1585" path="%60"/>
+   <linked-el length="33" name="%20" offset="336" path="%60"/>
+   <linked-el length="25" name="%20" offset="655" path="%49"/>
+   <linked-el length="34" name="%20" offset="1942" path="%60"/>
+   <linked-el length="17" name="%20" offset="821" path="%49"/>
+   <linked-el length="29" name="%73" offset="2846" path="%42"/>
+   <linked-el length="21" name="%74" offset="4454" path="%51"/>
+   <linked-el length="19" name="%17" offset="3201" path="%57"/>
+   <linked-el length="41" name="%17" offset="814" path="%56"/>
+   <linked-el length="41" name="%17" offset="2509" path="%56"/>
+   <linked-el length="19" name="%17" offset="3269" path="%57"/>
+   <linked-el length="67" name="%17" offset="3621" path="%57"/>
+   <linked-el length="60" name="%17" offset="2146" path="%56"/>
+   <linked-el length="25" name="%17" offset="3050" path="%57"/>
+   <linked-el length="18" name="%17" offset="3339" path="%57"/>
+   <linked-el length="81" name="%17" offset="2872" path="%55"/>
+   <linked-el length="41" name="%17" offset="631" path="%56"/>
+   <linked-el length="22" name="%17" offset="3129" path="%57"/>
+   <linked-el length="44" name="%17" offset="559" path="%56"/>
+   <linked-el length="28" name="%17" offset="2939" path="%57"/>
+   <linked-el length="40" name="%17" offset="1811" path="%56"/>
+   <linked-el length="62" name="%75" offset="903" path="%64"/>
+   <linked-el length="61" name="%75" offset="1560" path="%64"/>
+   <linked-el length="81" name="%75" offset="2872" path="%55"/>
+   <linked-el length="42" name="%75" offset="2584" path="%65"/>
+   <linked-el length="21" name="%75" offset="2778" path="%55"/>
+   <linked-el length="57" name="%75" offset="1180" path="%64"/>
+   <linked-el length="37" name="%75" offset="2852" path="%65"/>
+   <linked-el length="34" name="%75" offset="2694" path="%55"/>
+   <linked-el length="62" name="%76" offset="1627" path="%64"/>
+   <linked-el length="63" name="%76" offset="2066" path="%64"/>
+   <linked-el length="45" name="%76" offset="1109" path="%49"/>
+   <linked-el length="47" name="%76" offset="1379" path="%49"/>
+   <linked-el length="21" name="%77" offset="4137" path="%51"/>
+   <linked-el length="21" name="%77" offset="5356" path="%53"/>
+   <linked-el length="16" name="%78" offset="618" path="%42"/>
+   <linked-el length="21" name="%79" offset="4454" path="%51"/>
+   <linked-el length="21" name="%79" offset="5531" path="%53"/>
+   <linked-el length="30" name="%31" offset="2092" path="%62"/>
+   <linked-el length="42" name="%31" offset="1815" path="%62"/>
+   <linked-el length="46" name="%31" offset="1941" path="%62"/>
+   <linked-el length="158" name="%80" offset="1519" path="%81"/>
+   <linked-el length="81" name="%38" offset="2872" path="%55"/>
+   <linked-el length="61" name="%38" offset="914" path="%61"/>
+   <linked-el length="61" name="%38" offset="911" path="%63"/>
+   <linked-el length="158" name="%82" offset="1519" path="%81"/>
+   <linked-el length="81" name="%37" offset="2872" path="%55"/>
+   <linked-el length="61" name="%37" offset="914" path="%61"/>
+   <linked-el length="61" name="%37" offset="911" path="%63"/>
+   <linked-el length="21" name="%83" offset="5531" path="%53"/>
+   <linked-el length="61" name="%84" offset="963" path="%81"/>
+   <linked-el length="60" name="%84" offset="1168" path="%81"/>
+   <linked-el length="158" name="%84" offset="1519" path="%81"/>
+   <linked-el length="46" name="%84" offset="1419" path="%81"/>
+   <linked-el length="64" name="%84" offset="637" path="%81"/>
+   <linked-el length="61" name="%84" offset="728" path="%81"/>
+   <linked-el length="119" name="%84" offset="1255" path="%81"/>
+   <linked-el length="51" name="%84" offset="858" path="%81"/>
+   <linked-el length="42" name="%11" offset="2584" path="%65"/>
+   <linked-el length="25" name="%11" offset="2586" path="%55"/>
+   <linked-el length="60" name="%11" offset="1854" path="%64"/>
+   <linked-el length="38" name="%11" offset="3045" path="%65"/>
+   <linked-el length="37" name="%11" offset="2852" path="%65"/>
+   <linked-el length="25" name="%11" offset="582" path="%64"/>
+   <linked-el length="19" name="%27" offset="1905" path="%44"/>
+   <linked-el length="37" name="%19" offset="842" path="%60"/>
+   <linked-el length="41" name="%19" offset="2346" path="%60"/>
+   <linked-el length="42" name="%19" offset="402" path="%60"/>
+   <linked-el length="36" name="%19" offset="1585" path="%60"/>
+   <linked-el length="33" name="%19" offset="336" path="%60"/>
+   <linked-el length="34" name="%19" offset="1942" path="%60"/>
+   <linked-el length="28" name="%19" offset="451" path="%49"/>
+   <linked-el length="41" name="%19" offset="1219" path="%60"/>
+  </el>
+ </validation>
+ <aliases>
+  <alias path="compteActif.admin" value="%43"/>
+  <alias
+   path="/projet-web/src/main/java/projet/jsf/data/mapper/IMapper.java" value="%29"/>
+  <alias path="strictDelimiterMatching" value="%46"/>
+  <alias
+   path="/projet-web/src/main/webapp/pages/admin/AccueilAdmin.xhtml" value="%65"/>
+  <alias path="project" value="%52"/>
+  <alias
+   path="/projet-web/src/main/java/projet/jsf/model/standard/ModelReservation.java" value="%9"/>
+  <alias path="dir" value="%58"/>
+  <alias path="jdbc.url" value="%59"/>
+  <alias
+   path="/projet-web/src/main/java/projet/jsf/data/Utilisateur.java" value="%21"/>
+  <alias path="compteActif" value="%66"/>
+  <alias
+   path="/projet-web/src/main/java/projet/converter/ConverterUtilisateur.java" value="%24"/>
+  <alias
+   path="/projet-ejb/src/main/java/projet/ejb/dao/IDaoUtilisateur.java" value="%23"/>
+  <alias path="project.groupId" value="%67"/>
+  <alias path="converterGetId" value="%40"/>
+  <alias path="dir.sql" value="%70"/>
+  <alias
+   path="/projet-ejb/src/main/java/projet/ejb/dao/IDaoReservation.java" value="%12"/>
+  <alias
+   path="/projet-web/src/main/webapp/pages/user/formulaireReservation.xhtml" value="%56"/>
+  <alias path="initParam" value="%71"/>
+  <alias path="/projet-web/src/main/java/projet/jsf/util/UtilJsf.java" value="%26"/>
+  <alias
+   path="/projet-web/src/main/webapp/pages/user/listeParcelle-User.xhtml" value="%55"/>
+  <alias
+   path="/projet-ejb/src/main/java/projet/ejb/dao/jpa/DaoUtilisateur.java" value="%2"/>
+  <alias path="converterParcelle" value="%36"/>
+  <alias
+   path="/projet-web/src/main/java/projet/jsf/data/execute-sql.xml" value="%42"/>
+  <alias
+   path="/projet-ejb/src/main/java/projet/ejb/data/mapper/IMapperEjb.java" value="%18"/>
+  <alias path="modelUtilisateur" value="%20"/>
+  <alias
+   path="/projet-web/src/main/java/projet/jsf/util/ConverterGetId.java" value="%39"/>
+  <alias path="version.ejb.plugin" value="%74"/>
+  <alias path="modelReservation" value="%17"/>
+  <alias path="/projet-web/src/main/webapp/template/page-standard.xhtml" value="%44"/>
+  <alias
+   path="/projet-ejb/src/main/java/projet/ejb/service/standard/ServiceUtilisateur.java" value="%3"/>
+  <alias
+   path="/projet-web/target/generated-sources/annotations/projet/jsf/data/mapper/IMapperReservationImpl.java" value="%8"/>
+  <alias path="resource" value="%76"/>
+  <alias path="/projet-web/src/main/webapp/pages/admin/navAdmin.xhtml" value="%61"/>
+  <alias path="project.artifactId" value="%77"/>
+  <alias
+   path="/projet-web/src/main/java/projet/jsf/util/ConverterToString.java" value="%0"/>
+  <alias
+   path="/projet-web/src/main/java/projet/jsf/data/mapper/IMapperReservation.java" value="%15"/>
+  <alias path="dir.driver" value="%78"/>
+  <alias
+   path="/projet-web/target/generated-sources/annotations/projet/jsf/data/mapper/IMapperImpl.java" value="%28"/>
+  <alias path="version" value="%79"/>
+  <alias path="facesContext.messageList" value="%80"/>
+  <alias
+   path="/projet-ejb/src/main/java/projet/ejb/service/standard/ServiceParcelle.java" value="%7"/>
+  <alias
+   path="/projet-web/src/main/webapp/pages/admin/listeParcelle.xhtml" value="%64"/>
+  <alias
+   path="/projet-ejb/src/main/java/projet/ejb/dao/jpa/DaoReservation.java" value="%16"/>
+  <alias path="version.war.plugin" value="%83"/>
+  <alias path="/projet-web/src/main/webapp/pages/user/nav.xhtml" value="%63"/>
+  <alias path="/projet-web/src/main/webapp/pages/user/formulaire.xhtml" value="%60"/>
+  <alias
+   path="/projet-web/src/main/java/projet/jsf/model/standard/ModelUtilisateur.java" value="%19"/>
+  <alias path="jdbc.password" value="%41"/>
+  <alias
+   path="/projet-ejb/target/generated-sources/annotations/projet/ejb/data/mapper/IMapperEjbImpl.java" value="%13"/>
+  <alias path="converterUtilisateur" value="%25"/>
+  <alias path="jdbc.user" value="%45"/>
+  <alias path="delimitertype" value="%47"/>
+  <alias path="modelCompte" value="%48"/>
+  <alias path="version.ejb" value="%50"/>
+  <alias
+   path="/projet-ejb/src/main/java/projet/ejb/service/standard/ServiceReservation.java" value="%4"/>
+  <alias path="jdbc" value="%54"/>
+  <alias
+   path="/projet-web/src/main/webapp/pages/admin/listeReservation.xhtml" value="%57"/>
+  <alias
+   path="/projet-web/src/main/java/projet/jsf/data/mapper/IMapperParcelle.java" value="%34"/>
+  <alias path="modelParcelle" value="%14"/>
+  <alias path="/projet-web/src/main/webapp/connexion.xhtml" value="%62"/>
+  <alias path="compteActif.loggedIn" value="%68"/>
+  <alias path="version.war" value="%69"/>
+  <alias path="modelInfo" value="%33"/>
+  <alias path="/projet-web/pom.xml" value="%53"/>
+  <alias
+   path="/projet-web/src/main/java/projet/jsf/model/standard/ModelConnexion.java" value="%22"/>
+  <alias
+   path="/projet-web/src/main/java/projet/jsf/data/Reservation.java" value="%72"/>
+  <alias path="jdbc.driver" value="%73"/>
+  <alias path="/projet-web/src/main/java/projet/jsf/data/Parcelle.java" value="%75"/>
+  <alias
+   path="/projet-web/src/main/java/projet/converter/ConverterParcelle.java" value="%35"/>
+  <alias path="converterToString" value="%1"/>
+  <alias path="/projet-ejb/pom.xml" value="%51"/>
+  <alias
+   path="/projet-ejb/src/main/java/projet/ejb/dao/IDaoParcelle.java" value="%30"/>
+  <alias path="modelConnexion" value="%31"/>
+  <alias
+   path="/projet-ejb/src/main/java/projet/ejb/service/standard/ServiceConnexion.java" value="%5"/>
+  <alias path="utilisateurActif" value="%38"/>
+  <alias
+   path="/projet-web/src/main/java/projet/jsf/util/UtilisateurActif.java" value="%37"/>
+  <alias path="facesContext" value="%82"/>
+  <alias
+   path="/projet-web/src/main/java/projet/jsf/model/standard/ModelInfo.java" value="%32"/>
+  <alias path="requestScope" value="%84"/>
+  <alias path="/projet-web/src/main/webapp/pages/admin/liste.xhtml" value="%49"/>
+  <alias
+   path="/projet-web/target/generated-sources/annotations/projet/jsf/data/mapper/IMapperParcelleImpl.java" value="%10"/>
+  <alias
+   path="/projet-web/src/main/java/projet/jsf/model/standard/ModelParcelle.java" value="%11"/>
+  <alias path="/projet-web/src/main/webapp/erreur.xhtml" value="%81"/>
+  <alias path="utilJsf" value="%27"/>
+  <alias
+   path="/projet-ejb/src/main/java/projet/ejb/dao/jpa/DaoParcelle.java" value="%6"/>
+ </aliases>
+ <includes/>
+ <uris>
+  <uri value="http://xmlns.jcp.org/jsf/core">
+   <prefix>f</prefix>
+  </uri>
+  <uri value="http://xmlns.jcp.org/jsf/html">
+   <prefix>h</prefix>
+  </uri>
+  <uri value="http://java.sun.com/jsf/core">
+   <prefix>f</prefix>
+  </uri>
+  <uri value="http://java.sun.com/jsf/html">
+   <prefix>h</prefix>
+  </uri>
+ </uris>
+</kb-project>

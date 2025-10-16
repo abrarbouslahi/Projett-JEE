@@ -1,0 +1,10 @@
+SET search_path TO projet;
+
+ 
+INSERT INTO utilisateur (pseudo, mot_de_passe, email, role)
+VALUES
+('admine', 'admin123', 'admin@gmail.fr', 'admin'),
+('adh122', 'adh122', 'adh1@gmail.fr', 'user');
+
+
+

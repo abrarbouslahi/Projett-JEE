@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+     xmlns:h="http://java.sun.com/jsf/html"
+     xmlns:f="http://java.sun.com/jsf/core"
+     xmlns:ui="http://java.sun.com/jsf/facelets"
+     template="/template/page-standard.xhtml">
+
+    <!-- 🔹 Titre de la page -->
+    <style>
+
+
+nav {
+	background-color: #e0f2f1;
+	padding: 10px;
+	border-radius: 5px;
+	margin-bottom: 20px;
+}
+
+nav ul {
+	list-style: none;
+	display: flex;
+	gap: 15px;
+	margin: 0;
+	padding: 0;
+}
+
+nav li {
+	display: inline;
+}
+
+nav a {
+	text-decoration: none;
+	color: #004d40;
+	font-weight: bold;
+}
+
+nav a:hover {
+	text-decoration: underline;
+}
+
+.hidden {
+	display: none;
+}
+
+
+
+}
+</style>
+    <ui:define name="titre">Liste des Parcelles</ui:define>
+
+    <!-- 🔹 Contenu principal -->
+    <ui:define name="contenu">
+
+        <h:form>
+<nav>
+			<ul>
+				<li><h:link value="Accueil" outcome="AccueilAdmin" /></li>
+				<li><h:link value="Réservations" outcome="Réservation" /></li>
+				<li><h:link value="Paiements" outcome="Paiement" /></li>
+				<li><h:link value="Parcelles" outcome="listeParcelle" /></li>
+			</ul>
+		</nav>
+            <!-- Tableau des parcelles -->
+            <h:dataTable styleClass="liste"
+                value="#{modelParcelle.liste}" var="item"
+                rowClasses="impair, pair" columnClasses="left,left,center">
+
+                <!-- Numéro -->
+                <h:column>
+                    <f:facet name="header">
+                        <h:outputText value="Numéro de parcelle" />
+                    </f:facet>
+                    #{item.numeroParcelle}
+                </h:column>
+
+                <!-- Surface -->
+                <h:column>
+                    <f:facet name="header">
+                        <h:outputText value="Surface (m²)" />
+                    </f:facet>
+                    #{item.surfaceM2}
+                </h:column>
+
+                <!-- Actions -->
+                <h:column>
+                    <f:facet name="header">
+                        <h:outputText value="Actions" />
+                    </f:facet>
+
+                    <!-- Bouton Modifier -->
+                    <h:button
+                        outcome="formulaire-parcelle?id=#{item.id}"
+                        image="#{resource['images:modifier.png']}"
+                        title="Modifier"
+                        styleClass="image-action" />
+
+                    <!-- Bouton Supprimer -->
+                    <h:commandButton action="#{modelParcelle.supprimer(item)}"
+                        value="Supprimer"
+                        onclick="return confirm('Confirmez-vous la suppression de cette parcelle ?')"
+                        image="#{resource['images:supprimer.png']}"
+                        title="Supprimer"
+                        styleClass="image-action">
+                        <f:ajax render="@form" execute="@form" />
+                    </h:commandButton>
+                </h:column>
+
+            </h:dataTable>
+
+            <br />
+
+            <!-- Bouton Ajouter -->
+         <h:button value="➕ Ajouter une parcelle" outcome="AccueilAdmin" styleClass="btn" />
+
+        </h:form>
+
+    </ui:define>
+</ui:composition>

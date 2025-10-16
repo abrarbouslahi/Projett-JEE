@@ -1,0 +1,104 @@
+package projet.ejb.data.mapper;
+
+
+
+import javax.enterprise.context.ApplicationScoped;
+import projet.commun.dto.*;
+import projet.ejb.data.*;
+
+/**
+ * Implémentation manuelle du mapper EJB
+ * (permet de convertir entre DTO et entités JPA)
+ */
+@ApplicationScoped
+public class MapperEjbImpl implements IMapperEjb {
+
+    // ===== Utilisateur =====
+    @Override
+    public Utilisateur map(DtoUtilisateur source) {
+        if (source == null) return null;
+        Utilisateur entity = new Utilisateur();
+        entity.setId(source.getId());
+        entity.setPseudo(source.getPseudo());
+        entity.setMotDePasse(source.getMotDePasse());
+        entity.setEmail(source.getEmail());
+        entity.setRole(source.getRole());
+        return entity;
+    }
+
+    @Override
+    public DtoUtilisateur map(Utilisateur source) {
+        if (source == null) return null;
+        DtoUtilisateur dto = new DtoUtilisateur();
+        dto.setId(source.getId());
+        dto.setPseudo(source.getPseudo());
+        dto.setMotDePasse(source.getMotDePasse());
+        dto.setEmail(source.getEmail());
+        dto.setRole(source.getRole());
+        return dto;
+    }
+
+    // ===== Parcelle =====
+    @Override
+    public Parcelle map(DtoParcelle source) {
+        if (source == null) return null;
+        Parcelle entity = new Parcelle();
+        entity.setId(source.getId());
+        entity.setNumeroParcelle(source.getNumeroParcelle());
+        entity.setSurfaceM2(source.getSurfaceM2());
+        return entity;
+    }
+
+    @Override
+    public DtoParcelle map(Parcelle source) {
+        if (source == null) return null;
+        DtoParcelle dto = new DtoParcelle();
+        dto.setId(source.getId());
+        dto.setNumeroParcelle(source.getNumeroParcelle());
+        dto.setSurfaceM2(source.getSurfaceM2());
+        return dto;
+    }
+
+    // ===== Reservation =====
+    @Override
+    public Reservation map(DtoReservation source) {
+        if (source == null) return null;
+        Reservation entity = new Reservation();
+        entity.setId(source.getId());
+        entity.setCultureNom(source.getCultureNom());
+        entity.setTelephone(source.getTelephone());
+        entity.setDateReservation(source.getDateReservation());
+
+        if (source.getUtilisateurId() > 0) {
+            Utilisateur u = new Utilisateur();
+            u.setId(source.getUtilisateurId());
+            entity.setUtilisateur(u);
+        }
+
+        if (source.getParcelleId() > 0) {
+            Parcelle p = new Parcelle();
+            p.setId(source.getParcelleId());
+            entity.setParcelle(p);
+        }
+
+        return entity;
+    }
+
+    @Override
+    public DtoReservation map(Reservation source) {
+        if (source == null) return null;
+        DtoReservation dto = new DtoReservation();
+        dto.setId(source.getId());
+        dto.setCultureNom(source.getCultureNom());
+        dto.setTelephone(source.getTelephone());
+        dto.setDateReservation(source.getDateReservation());
+
+        if (source.getUtilisateur() != null)
+            dto.setUtilisateurId(source.getUtilisateur().getId());
+
+        if (source.getParcelle() != null)
+            dto.setParcelleId(source.getParcelle().getId());
+
+        return dto;
+    }
+}

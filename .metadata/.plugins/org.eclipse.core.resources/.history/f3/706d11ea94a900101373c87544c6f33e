@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+                xmlns:h="http://xmlns.jcp.org/jsf/html"
+                xmlns:f="http://xmlns.jcp.org/jsf/core"
+                xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+                template="/template/page-standard.xhtml">
+
+    <ui:define name="titre">
+        Ajouter une réservation
+    </ui:define>
+
+    <ui:define name="contenu">
+
+        <h:form styleClass="form-container">
+
+            <h2>Nouvelle Réservation</h2>
+            <h:messages globalOnly="true" layout="table" style="color:red;" />
+
+            <!-- Affiche juste l'ID récupéré -->
+            <h:outputLabel value="ID utilisateur :" />
+            <h:outputText value="#{modelReservation.courant.utilisateurId}" 
+                          style="font-weight:bold; color:#2c662d;" />
+            <br/><br/>
+
+              
+
+            <!-- Culture -->
+            <h:outputLabel for="culture" value="Culture :" />
+            <h:inputText id="culture" value="#{modelReservation.courant.cultureNom}" 
+                         required="true"
+                         requiredMessage="Le nom de la culture est obligatoire." />
+            <br/><br/>
+
+            <!-- Téléphone -->
+            <h:outputLabel for="telephone" value="Téléphone :" />
+            <h:inputText id="telephone" value="#{modelReservation.courant.telephone}" 
+                         maxlength="20" 
+                         placeholder="ex: 06 12 34 56 78" />
+            <br/><br/>
+
+            <!-- Boutons -->
+            <h:commandButton value="💾 Valider" 
+                             action="#{modelReservation.validerMiseAJour}" 
+                             styleClass="btn" />
+         
+            <h:button value="Annuler" 
+                      outcome="liste-reservations" 
+                      styleClass="btn-cancel" />
+
+        </h:form>
+
+        <style>
+            .form-container {
+                background-color: #f7fff0;
+                border: 2px solid #9acd32;
+                border-radius: 12px;
+                padding: 25px;
+                width: 420px;
+                margin: 40px auto;
+                box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+                text-align: left;
+            }
+            .btn {
+                background-color: #4caf50;
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 6px;
+                cursor: pointer;
+            }
+            .btn:hover { background-color: #45a049; }
+            .btn-cancel {
+                background-color: #888;
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 6px;
+                cursor: pointer;
+            }
+            .btn-cancel:hover { background-color: #666; }
+        </style>
+
+    </ui:define>
+</ui:composition>

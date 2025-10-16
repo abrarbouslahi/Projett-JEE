@@ -1,0 +1,13 @@
+SET search_path TO projet;
+
+ 
+INSERT INTO utilisateur (pseudo, mot_de_passe, email, role)
+VALUES
+('admin', 'admin123', 'admin@maboutique.fr', 'admin'),
+('adh1', 'adh1', 'adh1@maboutique.fr', 'user');
+ON CONFLICT (pseudo) DO NOTHING;
+
+INSERT INTO parcelle (numero_parcelle, surface_m2) VALUES
+(1, 20.0),
+(2, 15.5),
+(3, 30.25);

@@ -1,0 +1,87 @@
+<ui:composition template="/template.xhtml"
+    xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:h="http://xmlns.jcp.org/jsf/html"
+    xmlns:ui="http://xmlns.jcp.org/jsf/facelets">
+
+    <ui:define name="title">Tableau de bord - Administrateur</ui:define>
+
+    <ui:define name="content">
+        <style>
+            body, html {
+                margin: 0;
+                padding: 0;
+                height: 100%;
+                font-family: "Segoe UI", sans-serif;
+            }
+
+            .dashboard-container {
+                background-image: url("#{resource['images:jardin-admin.jpg']}");
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+            }
+
+            .navbar {
+                background-color: rgba(0, 100, 0, 0.8);
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 15px 40px;
+                color: white;
+                font-weight: bold;
+            }
+
+            .navbar a {
+                color: white;
+                text-decoration: none;
+                margin: 0 15px;
+                font-size: 1.1em;
+            }
+
+            .navbar a:hover {
+                text-decoration: underline;
+            }
+
+            .content-center {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                color: white;
+                background-color: rgba(0, 0, 0, 0.4);
+            }
+
+            .content-center h1 {
+                font-size: 2.5em;
+                margin-bottom: 15px;
+            }
+
+            .content-center p {
+                font-size: 1.3em;
+            }
+        </style>
+
+        <div class="dashboard-container">
+            <div class="navbar">
+                <div>🌿 Admin Dashboard</div>
+                <div>
+                    <h:link value="Parcelles" outcome="/pages/admin/parcelles" />
+                    <h:link value="Réservations" outcome="/pages/admin/reservations" />
+                    <h:link value="Paiements" outcome="/pages/admin/paiements" />
+                    <h:link value="Déconnexion" outcome="/connexion.xhtml" />
+                </div>
+ 
+            </div>
+
+            <div class="content-center">
+                <h1>Bienvenue, Administrateur 👑</h1>
+                <p>Gérez les parcelles, les réservations et les paiements du potager partagé.</p>
+            </div>
+        </div>
+    </ui:define>
+</ui:composition>

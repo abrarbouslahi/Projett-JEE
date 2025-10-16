@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+                xmlns:h="http://xmlns.jcp.org/jsf/html"
+                xmlns:f="http://xmlns.jcp.org/jsf/core"
+                xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+                template="/template/page-standard.xhtml">
+
+    <ui:define name="titre">
+        Accueil Administrateur - Potager
+    </ui:define>
+
+    <ui:define name="contenu">
+
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f1f8e9;
+                margin: 0;
+            }
+
+            nav {
+                background-color: #e0f2f1;
+                padding: 10px;
+                border-radius: 5px;
+                margin-bottom: 20px;
+            }
+
+            nav ul {
+                list-style: none;
+                display: flex;
+                gap: 15px;
+                margin: 0;
+                padding: 0;
+            }
+
+            nav li {
+                display: inline;
+            }
+
+            nav a {
+                text-decoration: none;
+                color: #004d40;
+                font-weight: bold;
+            }
+
+            nav a:hover {
+                text-decoration: underline;
+            }
+
+            /* ==== IMAGE DE FOND ==== */
+            .image-container {
+                position: relative;
+                width: 100%;
+                height: 500px;
+                overflow: hidden;
+                border-radius: 15px;
+            }
+
+            .image-container img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                filter: brightness(80%);
+            }
+
+            /* ==== FORMULAIRE AU-DESSUS ==== */
+            .form-container {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                background-color: rgba(255, 255, 255, 0.9);
+                border: 2px solid #99c;
+                border-radius: 10px;
+                width: 320px;
+                padding: 25px;
+                text-align: center;
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            }
+
+            .hidden {
+                display: none;
+            }
+
+            .btn {
+                background-color: #99c;
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 5px;
+                cursor: pointer;
+                margin: 5px;
+            }
+
+            .btn:hover {
+                background-color: #779;
+            }
+
+            .btn-toggle {
+                display: block;
+                margin: 20px auto;
+                background-color: #8c9eff;
+            }
+
+            h3 {
+                margin-bottom: 15px;
+                color: #333;
+            }
+        </style>
+
+        <script>
+            function toggleForm() {
+                const form = document.getElementById("ajoutForm");
+                form.classList.toggle("hidden");
+            }
+        </script>
+
+        <!-- ======== NAVBAR ======== -->
+        <nav>
+            <ul>
+                <li><h:link value="Accueil" outcome="AccueilAdmin" /></li>
+                <li><h:link value="Réservations" outcome="Réservation" /></li>
+                <li><h:link value="Paiements" outcome="Paiement" /></li>
+                <li><h:link value="Parcelles" outcome="Paiement" /></li>
+            </ul>
+        </nav>
+
+        <!-- ======== IMAGE + FORMULAIRE ======== -->
+        <div class="image-container">
+            <h:graphicImage value="#{request.contextPath}/img/parcelle.jpg" alt="Potager" />
+
+            <!-- Bouton pour afficher le formulaire -->
+            <button class="btn btn-toggle" type="button" onclick="toggleForm()">➕ Ajouter une parcelle</button>
+
+            <!-- Formulaire affiché par-dessus -->
+            <div id="ajoutForm" class="form-container hidden">
+                <h3><b>Ajouter une nouvelle parcelle</b></h3>
+
+                <h:form>
+                    <h:panelGrid columns="2" columnClasses="label,value">
+                        <h:outputLabel for="numero" value="Numéro de la parcelle :" />
+                        <h:inputText id="numero" value="#{parcelleBean.nouveauNumero}" required="true" />
+
+                        <h:outputLabel for="surface" value="Surface (m²) :" />
+                        <h:inputText id="surface" value="#{parcelleBean.nouvelleSurface}" required="true" />
+                    </h:panelGrid>
+
+                    <br/>
+                    <h:commandButton value="💾 Enregistrer"
+                                     action="#{parcelleBean.ajouterParcelle}"
+                                     styleClass="btn" />
+
+                    <h:commandButton value="❌ Annuler"
+                                     type="button"
+                                     onclick="toggleForm()"
+                                     styleClass="btn" />
+                </h:form>
+            </div>
+        </div>
+
+        <h:messages globalOnly="true" style="margin-top: 20px; color: darkred;" />
+
+    </ui:define>
+</ui:composition>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move element &apos;execute-sql.xml&apos; to &apos;projet.jsf.data.Compte.java&apos;&#x0D;&#x0A;- Original project: &apos;projet&apos;&#x0D;&#x0A;- Destination element: &apos;projet.jsf.data.Compte.java&apos;&#x0D;&#x0A;- Original element: &apos;execute-sql.xml&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move file" destination="=projet-web/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;projet.jsf.data{Compte.java" element1="scripts-sql/execute-sql.xml" files="1" flags="589830" folders="0" id="org.eclipse.jdt.ui.move" policy="org.eclipse.jdt.ui.moveResources" qualified="false" references="true" stamp="1759769270881" units="0" version="1.0"/>
+</session>

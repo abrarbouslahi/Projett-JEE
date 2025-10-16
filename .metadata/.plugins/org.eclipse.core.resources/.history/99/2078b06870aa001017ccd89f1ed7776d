@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:h="http://xmlns.jcp.org/jsf/html"
+	xmlns:f="http://xmlns.jcp.org/jsf/core"
+	xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+	template="/template/page-standard.xhtml">
+
+	<ui:define name="titre">Réservation d'une parcelle</ui:define>
+
+	<ui:define name="contenu">
+
+		<h:form styleClass="form-container">
+
+			<h2>Réservation</h2>
+			<h:messages globalOnly="true" style="color:red;" />
+
+			<!-- IDs cachés -->
+			<h:inputHidden value="#{modelReservation.courant.utilisateurId}" />
+			<h:inputHidden value="#{modelReservation.courant.parcelleId}" />
+
+			<!-- Affichage lecture seule (prérempli depuis l’URL) -->
+			<h:outputLabel for="parcelleId" value="Parcelle ID :" />
+			<h:inputText id="parcelleId"
+				value="#{modelReservation.courant.parcelleId}" readonly="true"
+				style="background-color:#eee;" />
+			<br />
+			<br />
+
+			<h:outputLabel for="utilisateurId" value="Utilisateur ID :" />
+			<h:inputText id="utilisateurId"
+				value="#{modelReservation.courant.utilisateurId}" readonly="true"
+				style="background-color:#eee;" />
+			<br />
+			<br />
+
+			<!-- Saisie culture -->
+			<h:outputLabel for="culture" value="Culture :" />
+
+			<h:selectOneMenu id="culture"
+				value="#{modelReservation.courant.cultureNom}" required="true"
+				requiredMessage="Le nom de la culture est obligatoire.">
+
+				<f:selectItem itemLabel="-- Sélectionnez une culture --"
+					itemValue="" />
+				<f:selectItem itemLabel="Tomate" itemValue="Tomate" />
+				<f:selectItem itemLabel="Salade" itemValue="Salade" />
+				<f:selectItem itemLabel="Fraise" itemValue="Fraise" />
+				<f:selectItem itemLabel="Courgette" itemValue="Courgette" />
+				<f:selectItem itemLabel="Carotte" itemValue="Carotte" />
+				<f:selectItem itemLabel="Oignon" itemValue="Oignon" />
+				<f:selectItem itemLabel="Haricot vert" itemValue="Haricot vert" />
+				<f:selectItem itemLabel="Pomme de terre" itemValue="Pomme de terre" />
+				<f:selectItem itemLabel="Basilic" itemValue="Basilic" />
+				<f:selectItem itemLabel="Poivron" itemValue="Poivron" />
+
+			</h:selectOneMenu>
+			<br />
+			<br />
+
+
+			<h:outputLabel for="telephone" value="Téléphone :" />
+			<h:inputText id="telephone"
+				value="#{modelReservation.courant.telephone}" required="true"
+				requiredMessage="Le numéro de téléphone est obligatoire."
+				placeholder="ex : 06 12 34 56 78" maxlength="20" />
+			<br />
+			<br />
+
+			<h:outputLabel for="dateReservation"
+				value="Date et heure de réservation :" />
+			<h:inputText id="dateReservation" type="datetime-local"
+				value="#{modelReservation.courant.dateReservation}" required="true"
+				requiredMessage="Veuillez choisir une date et une heure." />
+			<br />
+			<br />
+
+
+			<br />
+
+			<!-- Boutons -->
+			<h:commandButton value="💾 Enregistrer la réservation"
+				action="#{modelReservation.validerMiseAJour}" styleClass="btn" />
+
+			<h:button value="Annuler" outcome="listeParcelle-User"
+				styleClass="btn-cancel" />
+
+		</h:form>
+
+		<style>
+.form-container {
+	background-color: #f7fff0;
+	border: 2px solid #9acd32;
+	border-radius: 12px;
+	padding: 25px;
+	width: 420px;
+	margin: 40px auto;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+	text-align: left;
+}
+
+.btn {
+	background-color: #4caf50;
+	color: white;
+	border: none;
+	padding: 10px 20px;
+	border-radius: 6px;
+	cursor: pointer;
+}
+
+.btn:hover {
+	background-color: #45a049;
+}
+
+.btn-cancel {
+	background-color: #888;
+	color: white;
+	border: none;
+	padding: 10px 20px;
+	border-radius: 6px;
+	cursor: pointer;
+}
+
+.btn-cancel:hover {
+	background-color: #666;
+}
+</style>
+
+	</ui:define>
+</ui:composition>

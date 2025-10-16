@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+     xmlns:h="http://java.sun.com/jsf/html"
+     xmlns:f="http://java.sun.com/jsf/core"
+     xmlns:ui="http://java.sun.com/jsf/facelets"
+     template="/template/page-standard.xhtml">
+
+    <ui:define name="titre">Liste des Parcelles</ui:define>
+
+    <ui:define name="contenu">
+
+        <style>
+            .card-container {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 20px;
+                margin-top: 20px;
+            }
+
+            .card {
+                background-color: #ffffff;
+                border-radius: 15px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+                width: 280px;
+                padding: 20px;
+                text-align: center;
+                transition: transform 0.2s ease, box-shadow 0.2s ease;
+            }
+
+            .card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            }
+
+            .card h3 {
+                color: #2e7d32;
+                margin-bottom: 10px;
+                font-size: 22px;
+            }
+
+            .card p {
+                margin: 5px 0;
+                color: #555;
+                font-size: 16px;
+            }
+
+            .reserve-btn {
+                margin-top: 15px;
+                background-color: #66bb6a;
+                color: white;
+                border: none;
+                border-radius: 8px;
+                padding: 10px 20px;
+                cursor: pointer;
+                font-size: 15px;
+                transition: background-color 0.3s ease;
+            }
+
+            .reserve-btn:hover {
+                background-color: #388e3c;
+            }
+        </style>
+        <nav style="background-color:#e0f2f1; padding:10px; border-radius:5px;">
+            <ul style="list-style:none; display:flex; gap:15px; margin:0; padding:0;">
+                <li><h:link value="Accueil" outcome="listeParcelle-User" /></li>
+                <li><h:link value="Réservation" outcome="Réservation" /></li>
+                <li><h:link value="Paiement" outcome="Paiement" /></li>
+            </ul>
+        </nav>
+       
+<h:graphicImage value="/img/parcelle.jpg" alt="Image du potager"
+			style="width:1000px; border-radius:15px; margin-top:50px;" />
+			
+        <h:form>
+        
+            <div class="card-container">
+                <ui:repeat value="#{modelParcelle.liste}" var="item">
+
+                    <div class="card">
+                        <h3>Parcelle n° #{item.numeroParcelle}</h3>
+                        <p><b>Surface :</b> #{item.surfaceM2} m²</p>
+
+                        <h:commandButton value="💾 Réserver"
+                 action="formulaireReservation?faces-redirect=true"
+                 styleClass="reserve-btn" />
+
+                    </div>
+
+                </ui:repeat>
+            </div>
+        </h:form>
+
+    </ui:define>
+</ui:composition>

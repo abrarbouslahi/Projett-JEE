@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<ui:composition template="/template/page-standard.xhtml"
+    xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:h="http://java.sun.com/jsf/html"
+    xmlns:f="http://java.sun.com/jsf/core"
+    xmlns:ui="http://java.sun.com/jsf/facelets">
+
+    <ui:define name="titre">Bienvenue - Projet JEE</ui:define>
+
+    <ui:define name="contenu">
+
+        <style>
+            .container {
+                text-align: center;
+                margin-top: 40px;
+            }
+
+            .banner img {
+                width: 80%;
+                max-width: 600px;
+                border-radius: 20px;
+                box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            }
+
+            .btn-large {
+                font-size: 20px;
+                padding: 15px 40px;
+                margin: 20px;
+                border-radius: 30px;
+                background-color: #2a9d8f;
+                color: white;
+                border: none;
+                cursor: pointer;
+                transition: 0.3s;
+            }
+
+            .btn-large:hover {
+                background-color: #21867a;
+            }
+
+            .form-login {
+                margin-top: 40px;
+                display: inline-block;
+                text-align: left;
+                background: #f9f9f9;
+                padding: 25px 40px;
+                border-radius: 20px;
+                box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            }
+
+            .form-login label {
+                display: block;
+                margin-top: 10px;
+                font-weight: bold;
+            }
+
+            .hidden {
+                display: none;
+            }
+        </style>
+
+        <div class="container">
+
+            <!-- Image -->
+            <div class="banner">
+                <h:graphicImage library="images" name="garden.jpg" alt="Potager partagé" />
+            </div>
+
+            <!-- Boutons -->
+            <h:form>
+                <!-- ✅ Bouton Sign Up vers formulaire -->
+                <h:button 
+                    value="Sign Up"
+                    outcome="/pages/user/formulaire"
+                    styleClass="btn-large" />
+
+                <!-- ✅ Bouton Sign In affiche le formulaire -->
+                <h:commandButton 
+                    value="Sign In"
+                    type="button"
+                    onclick="toggleLogin()" 
+                    styleClass="btn-large" />
+            </h:form>
+
+            <!-- Formulaire de connexion caché -->
+            <div id="loginForm" class="form-login hidden">
+                <h:form>
+                    <h:messages globalOnly="true" style="color:red;" />
+
+                    <label>Pseudo :</label>
+                    <h:inputText value="#{modelConnexion.courant.pseudo}" required="true" />
+
+                    <label>Mot de passe :</label>
+                    <h:inputSecret value="#{modelConnexion.courant.motDePasse}" required="true" />
+
+                    <br/><br/>
+                    <h:commandButton value="Se connecter" 
+                        action="#{modelConnexion.connect()}" 
+                        styleClass="btn-large" />
+                    <input type="reset" 
+                        value="Effacer" 
+                        class="btn-large" 
+                        style="background-color:#e76f51;" />
+                </h:form>
+            </div>
+
+        </div>
+
+        <script>
+            function toggleLogin() {
+                const form = document.getElementById("loginForm");
+                form.classList.toggle("hidden");
+            }
+        </script>
+
+    </ui:define>
+</ui:composition>

@@ -1,0 +1,13 @@
+SET search_path TO projet;
+
+ 
+INSERT INTO utilisateur (pseudo, mot_de_passe, email, role)
+VALUES
+('abrar', 'bouslahi', 'admin@maboutique.fr', 'admin'),
+('rihab', 'arsalane', 'adh1@maboutique.fr', 'user');
+
+
+INSERT INTO parcelle (numero_parcelle, surface_m2) VALUES
+(1, 20.0),
+(2, 15.5),
+(3, 30.25);

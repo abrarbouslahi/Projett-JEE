@@ -1,0 +1,9 @@
+INDEX VERSION 1.4+C:\Projet-JEE\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1713671660.index
+4220092222.index
+1389037345.index
+2680730052.index
+3172561232.index
+2257903390.index
+2196374038.index
+3345475830.index

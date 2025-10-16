@@ -1,0 +1,114 @@
+package projet.jsf.model.standard;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.List;
+
+import javax.ejb.EJB;
+import javax.faces.view.ViewScoped;
+import javax.inject.Inject;
+import javax.inject.Named;
+
+import projet.commun.dto.DtoReservation;
+import projet.commun.exception.ExceptionValidation;
+import projet.commun.service.IServiceReservation;
+import projet.jsf.data.Reservation;
+import projet.jsf.data.mapper.IMapperReservation;
+import projet.jsf.util.UtilJsf;
+
+@SuppressWarnings("serial")
+@Named
+@ViewScoped
+public class ModelReservation implements Serializable {
+
+    //-------
+    // Champs
+    //-------
+
+    private List<Reservation> liste;
+    private Reservation courant;
+
+    @EJB
+    private IServiceReservation serviceReservation;
+
+    @Inject
+    private IMapperReservation mapper;
+
+    //-------
+    // Getters / Setters
+    //-------
+
+    public List<Reservation> getListe() {
+        if (liste == null) {
+            liste = new ArrayList<>();
+            for (DtoReservation dto : serviceReservation.listerTout()) {
+                liste.add(mapper.map(dto));
+            }
+        }
+        return liste;
+    }
+
+    public Reservation getCourant() {
+        if (courant == null) {
+            courant = new Reservation();
+        }
+        return courant;
+    }
+
+    public void setCourant(Reservation courant) {
+        this.courant = courant;
+    }
+
+    //-------
+    // Initialisations
+    //-------
+
+    public String actualiserCourant() {
+        if (courant != null) {
+            DtoReservation dto = serviceReservation.retrouver(courant.getId());
+            if (dto == null) {
+                UtilJsf.messageError("La réservation demandée n'existe pas.");
+                return "liste";
+            } else {
+                courant = mapper.map(dto);
+            }
+        }
+        return null;
+    }
+
+    //-------
+    // Actions
+    //-------
+
+    public String validerMiseAJour() {
+        try {
+            if (courant.getId() == 0) { // Nouvelle réservation
+                serviceReservation.inserer(mapper.map(courant));
+                UtilJsf.messageInfo("Réservation ajoutée avec succès.");
+            } else {
+                serviceReservation.modifier(mapper.map(courant));
+                UtilJsf.messageInfo("Réservation mise à jour avec succès.");
+            }
+
+            // Réinitialise la liste
+            liste = null;
+            
+            return "liste-reservations";
+
+        } catch (ExceptionValidation e) {
+            UtilJsf.messageError(e);
+            return null;
+        }
+    }
+
+    public String supprimer(Reservation item) {
+        try {
+            serviceReservation.supprimer(item.getId());
+            getListe().remove(item);
+            UtilJsf.messageInfo("Réservation supprimée avec succès.");
+        } catch (ExceptionValidation e) {
+            UtilJsf.messageError(e);
+        }
+        return null;
+    }
+}

@@ -1,0 +1,16 @@
+package projet.jsf.data.mapper;
+
+import projet.commun.dto.DtoReservation;
+import projet.jsf.data.Reservation;
+
+public interface IMapperReservation {
+
+    // Convertir du DTO (couche EJB) vers l’objet JSF (couche Web)
+    Reservation map(DtoReservation source);
+
+    // Convertir de l’objet JSF vers le DTO (pour envoi au service EJB)
+    DtoReservation map(Reservation source);
+
+    // Copier / Dupliquer une réservation JSF
+    Reservation duplicate(Reservation source);
+}
